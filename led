@@ -63,7 +63,7 @@ load_dotenv()
 GOOGLE_MAPS_API_KEY = os.getenv("GOOGLE_MAPS_API_KEY", "")
 SALES_EMAIL = os.getenv("SALES_EMAIL", "citysaleslive@gmail.com")
 SALES_NAME = os.getenv("SALES_NAME", "Austin")
-SALES_PHONE = os.getenv("SALES_PHONE", "")
+SALES_PHONE = os.getenv("SALES_PHONE", "817-676-2020")
 SALES_WEBSITE = os.getenv("SALES_WEBSITE", "https://p3avl.com/")
 SMTP_SERVER = os.getenv("SMTP_SERVER", "smtp.gmail.com")
 SMTP_PORT = int(os.getenv("SMTP_PORT", "587"))
@@ -772,7 +772,7 @@ def settings_ui():
         st.write("To enable one-click email sending, add these to your `.env` file:")
         st.code("""SALES_EMAIL=citysaleslive@gmail.com
 SALES_NAME=Austin
-SALES_PHONE=+1-XXX-XXX-XXXX
+SALES_PHONE=817-676-2020
 SMTP_SERVER=smtp.gmail.com
 SMTP_PORT=587
 SMTP_PASSWORD=your_gmail_app_password_here
